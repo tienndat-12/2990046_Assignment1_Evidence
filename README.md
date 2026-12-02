@@ -1,3 +1,5 @@
+### Please push the robot forward for several times to ensure the target_encoder_count will never falls below negative -> LIMITATION of the controller
+
 ### Serial-Controlled Motion Activation - Arduino source code ("Indi_D" in "2990046_Arduino_Code.zip")
 
 Controls the execution of the gyroscope monitoring and encoder-based rotation routine through serial commands.
